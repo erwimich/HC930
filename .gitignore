@@ -1,0 +1,14 @@
+# Firmware
+*.bin
+*.img
+HC930-built/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
